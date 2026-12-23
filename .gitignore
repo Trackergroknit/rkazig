@@ -1,0 +1,41 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+# Environment and credentials
+.env
+.env.*
+!.env.example
+*.pem
+
+# JavaScript and Next.js
+node_modules/
+.pnpm-store/
+.next/
+out/
+build/
+*.tsbuildinfo
+apps/web/next-env.d.ts
+apps/web/AGENTS.md
+
+# Rust
+target/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.coverage
+/coverage/
+
+# Local research data and generated results
+data/raw/
+data/aggregates/
+
+# Local files
+.DS_Store
+*.log
+
+/PLAN.md
+data/manifests/ingestion-runs.jsonl

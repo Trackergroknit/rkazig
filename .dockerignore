@@ -1,0 +1,32 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+.git
+.github
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Rust
+target/
+
+# JavaScript / Next.js
+apps/web/node_modules/
+apps/web/.next/
+apps/web/out/
+apps/web/tsconfig.tsbuildinfo
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Local data and generated artifacts (mounted at runtime via volumes)
+data/raw/
+data/aggregates/
+data/normalized/
+data/curated/
